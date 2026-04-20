@@ -1,0 +1,217 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html>
+<head>
+   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+   <meta name="GENERATOR" content="Mozilla/4.6 [de] (WinNT; I) [Netscape]">
+   <title>QRCode for Delphi</title>
+</head>
+<body bgcolor="#FFFFFF">
+
+<h1> RQRCode for Delphi</h1>
+<font face="Arial, Helvetica, sans-serif">Copyright J4L (<a href="http://www.java4less.com">http://www.java4less.com</a>). 
+</font> 
+<ul>
+  <li> <font face="Arial, Helvetica, sans-serif"><a href="#introduction">Introduction</a></font></li>
+  <li> <font face="Arial, Helvetica, sans-serif"><a href="#installation">Installation</a></font></li>
+  <li> <font face="Arial, Helvetica, sans-serif"><a href="#examples">Examples</a> 
+    </font></li>
+  <li> <font face="Arial, Helvetica, sans-serif"><a href="#fields">Properties 
+    and methods</a></font></li>
+</ul>
+<h2> <font face="Arial, Helvetica, sans-serif"><a NAME="introduction"></a>Introduction</font></h2>
+<p><font face="Arial, Helvetica, sans-serif">RQRCode is a Dephi Component that 
+  will allow you to create QRCode barcodes for your Delphi applications. The component 
+  has been developed using Delphi 4 and Delphi 7 so it should run in any Delphi 
+  version between 4 and 7 by simply recompiling the source code.</font></p>
+<p><font face="Arial, Helvetica, sans-serif">The QRCode following features are 
+  supported</font></p>
+<ul>
+  <li><font face="Arial, Helvetica, sans-serif"> AUTO, BYTE, ALPHA, NUMERIC and 
+    KANJI encoding. QR Code symbols can endode the following amount of data (for 
+    maximum symbol size - Version 40, error correction level L):</font> 
+    <ul>
+      <li><font face="Arial, Helvetica, sans-serif">numeric data: 7,089 characters 
+        </font></li>
+      <li><font face="Arial, Helvetica, sans-serif">alphanumeric data: 4,296 characters 
+        </font></li>
+      <li><font face="Arial, Helvetica, sans-serif">8-bit byte data: 2,953 characters</font></li>
+      <li><font face="Arial, Helvetica, sans-serif">Kanji data: 1,817 characters 
+        </font></li>
+    </ul>
+  </li>
+  <li><font face="Arial, Helvetica, sans-serif">Structured append. This allows 
+    files of data to be represented logically and continuously in up to 16 QR 
+    Code symbols. These may be scanned in any sequence to enable the original 
+    data to be correctly reconstructed.</font></li>
+  <li><font face="Arial, Helvetica, sans-serif">Versions 1 to 40. The version 
+    is the size of the symbol. Version 1 is a 21x21 matrix and version 40 is a 
+    177x177 matrix.</font></li>
+  <li><font face="Arial, Helvetica, sans-serif">Error correction levels L, H, 
+    M and Q.</font></li>
+  <li><font face="Arial, Helvetica, sans-serif">FNC1 mode. FNC1 mode is used for 
+    messages containing data formatted either in accordance with the UCC/EAN Application 
+    Identifiers standard or in accordance with a specific industry standard previously 
+    agreed with AIM International.</font></li>
+  <li><font face="Arial, Helvetica, sans-serif">Extended channel interpretation: 
+    This mechanism enables data using character sets other than the default encodable 
+    .<br>
+    &nbsp; </font></li>
+</ul>
+<p>&nbsp;</p>
+<h2> <font face="Arial, Helvetica, sans-serif"><a NAME="installation"></a>Installation</font></h2>
+<p><font face="Arial, Helvetica, sans-serif">In order to install from the<b> Delphi 
+  source code</b> (registered users only):</font>
+<ol>
+  <li><font face="Arial, Helvetica, sans-serif"> select<i> main menu -> component 
+    -> install component </i></font></li>
+  <li><font face="Arial, Helvetica, sans-serif">click on "<i>browse</i>" and select 
+    QRCode.pas.</font></li>
+  <li><font face="Arial, Helvetica, sans-serif"> click "<i>ok</i>" </font></li>
+  <li><font face="Arial, Helvetica, sans-serif">the control will appear in the 
+    "<i>Barcodes</i>" tab of the components palette.</font><font face="Arial, Helvetica, sans-serif"><br>
+    &nbsp; <br>
+    &nbsp; </font> </li>
+</ol>
+<h2> <font face="Arial, Helvetica, sans-serif"><a NAME="examples"></a>Examples</font></h2>
+<font face="Arial, Helvetica, sans-serif">In order to run the sample application 
+you must execute<b> barcode1D2DDemo.exe</b>. </font> 
+<blockquote> 
+  <p>&nbsp;</p>
+  <p align="center"><font face="Arial, Helvetica, sans-serif"><img src="images/aztecdemo.PNG" width="407" height="438"></font></p>
+  <p align="center">&nbsp;</p>
+  <p><font face="Arial, Helvetica, sans-serif">In the sample application you can 
+    set all properties of the Aztec code symbology.</font></p>
+  <p><font face="Arial, Helvetica, sans-serif">You can execute the following commands:</font></p>
+  <ul>
+    <li><font face="Arial, Helvetica, sans-serif">Refresh: repaint the symbol 
+      using the new properties.</font></li>
+    <li><font face="Arial, Helvetica, sans-serif">Print.</font></li>
+    <li><font face="Arial, Helvetica, sans-serif">Save BMP: save the symbol in 
+      bmp format.</font></li>
+  </ul>
+  <p align="left"><font face="Arial, Helvetica, sans-serif">The source code for 
+    the sample program can be found in the demoSrc subdirectory.</font> </p>
+</blockquote>
+<blockquote>&nbsp;</blockquote>
+<h2><font face="Arial, Helvetica, sans-serif"><a NAME="fields"></a>Properties 
+  and methods</font></h2>
+<p><font face="Arial, Helvetica, sans-serif">The TQRCode component has the following 
+  properties and methods: </font></p>
+<blockquote> 
+  <h3><font face="Arial, Helvetica, sans-serif"> Methods</font></h3>
+  <ul>
+    <li><font face="Arial, Helvetica, sans-serif"><b> paintBarcode(canvas)</b>: 
+      paints the barcode on the provided canvas. </font> 
+      <p><font face="Arial, Helvetica, sans-serif">You can use the component in 
+        order to paint onto an external canvas. For example, in order to create 
+        a bitmap file you would use the following code:</font></p>
+      <blockquote> 
+        <p><b><font face="Arial, Helvetica, sans-serif"></font></b><b><font size="-1" face="Arial, Helvetica, sans-serif">var</font></b><font size="-1" face="Arial, Helvetica, sans-serif"><br>
+          bmp: TBitmap;<br>
+          <b>begin</b><br>
+          <br>
+          bmp:=TBitmap.create();<br>
+          bmp.height:=200;<br>
+          bmp.width:=200; <br>
+          <br>
+          {use paintBarcode() to paint onto an external Canvas} <br>
+          barcode.paintBarcode(bmp.Canvas); </font></p>
+        <p><font size="-1" face="Arial, Helvetica, sans-serif">bmp.saveToFile('barcode.bmp');<br>
+          <br>
+          <b>end;</b></font><font size="-1"><b> </b></font></p>
+      </blockquote>
+    </li>
+  </ul>
+  <p>&nbsp;</p>
+  <h3> Properties</h3>
+  <ul>
+    <li><font face="Arial, Helvetica, sans-serif"><b>applicationIndicator</b>. 
+      used only if FNC1 mode is SECOND .</font></li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>autoConfigurate</b>: set 
+      it to true to select a larger barcode version (see preferredVersion) if 
+      the amount of data requires it.</font> </li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>backColor</b>: back color 
+      of the barcode.</font></li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>barColor</b>: color of the 
+      bars.</font></li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>code</b>: this is the value 
+      to be encoded.</font></li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>setCodeBinary(): </b>value 
+      to be encoded (as TQRIntegerArray which is an array of Integer values).</font></li>
+    <li><b><font face="Arial, Helvetica, sans-serif">eci:</font></b><font face="Arial, Helvetica, sans-serif"> 
+      extended channel interpretation identifier.</font></li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>correctionLevel</b>: Four 
+      levels of error correction recovery are defined in QR Code: </font> 
+      <ul>
+        <li><font face="Arial, Helvetica, sans-serif"> LEVEL_L = 0 ( 7 % ) </font></li>
+        <li><font face="Arial, Helvetica, sans-serif">LEVEL_M = 1 ( 15 % )</font></li>
+        <li><font face="Arial, Helvetica, sans-serif">LEVEL_Q = 2 ( 25% )</font></li>
+        <li><font face="Arial, Helvetica, sans-serif">EVEL_H = 3 ( 30% )</font></li>
+      </ul>
+    </li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>encoding</b>: valid encoding 
+      algorithms are:</font> 
+      <ul>
+        <li><font face="Arial, Helvetica, sans-serif">ENC_ALPHA = 0: encodes alphanumeric 
+          characters (digits 0 - 9; upper case letters A -Z; nine other characters: 
+          space, $ % * + - . / : ); )</font></li>
+        <li><font face="Arial, Helvetica, sans-serif"> ENC_BYTE = 1: encodes binary 
+          values ( 8-bit data)</font></li>
+        <li><font face="Arial, Helvetica, sans-serif"> ENC_NUMERIC = 2: encodes 
+          numeric values only (digits 0-9)</font></li>
+        <li><font face="Arial, Helvetica, sans-serif"> ENC_KANJI = 3: encodes 
+          Kanji characters. Kanji characters in QR Code can have values 8140 -9FFC 
+          and E040 - EBBF</font></li>
+        <li><font face="Arial, Helvetica, sans-serif"> ENC_AUTO = 4: automatic 
+          seleccion of the encoding algorithm</font></li>
+      </ul>
+    </li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>fnc1Mode:</b> </font> 
+      <ul>
+        <li><font face="Arial, Helvetica, sans-serif"> NO = 0 (default)</font></li>
+        <li><font face="Arial, Helvetica, sans-serif">FIRST = 1. This Mode Indicator 
+          identifies symbols encoding data formatted according to the UCC/EAN 
+          Application Identifiers standard. </font></li>
+        <li><font face="Arial, Helvetica, sans-serif">SECOND = 2. This Mode Indicator 
+          identifies symbols formatted in accordance with specific industry or 
+          application specifications previously agreed with AIM International. 
+          It is immediately followed by a one-byte codeword the value of which 
+          is that of the Application Indicator assigned to identify the specification 
+          concerned by AIM International.</font></li>
+      </ul>
+    </li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>currentX (readonly)<i>:</i></b> 
+      real size of the barcode. The value is set after the barcode is painted. 
+      Can be use to create an image of the exact size.</font></li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>currentY (readonly):</b> 
+      real size of the barcode. Can be use to create an image of the exact size.</font></li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>PreferredVersion</b>: Size 
+      (version) of the barcode , it can be any value between 1 and 40. If the 
+      autoconfigurate option is active a larger version will be automatically 
+      selected if the amount of data requires it. The symbol size can be 21 * 
+      21 modules to 177 * 177 modules (Versions 1 to 40, increasing in steps of 
+      4 modules per side).</font></li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>processTilde:</b> process 
+      the &quot; ~ &quot; in the string to be encoded<br>
+      <br>
+      ~dNNN represents the ascii character encoded by the 3 digits NNN. For exmaple, 
+      ~d065 represents the character 'A'. <br>
+      <br>
+      </font></li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>margin<i>: </i></b>margin 
+      in pixels (default is 30).</font></li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>moduleWidth</b>: size in 
+      pixels of the dots in the barcode</font></li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>structuredAppend</b>: set 
+      it to true to enable the structured append mode.</font></li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>structuredAppendIndex</b>: 
+      index of the barcode within the structured append sequence.</font></li>
+    <li><font face="Arial, Helvetica, sans-serif"><b>structuredAppendTotal</b>: 
+      number of symbols (barcodes) in the structured append sequence.</font> </li>
+  </ul>
+  <blockquote><font face="Arial, Helvetica, sans-serif"><br>
+    &nbsp; </font></blockquote>
+  <blockquote>&nbsp;</blockquote>
+</blockquote>
+</body>
+</html>

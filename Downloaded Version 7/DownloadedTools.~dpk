@@ -1,0 +1,81 @@
+package DownloadedTools;
+
+{$R *.res}
+{$R 'Exit Win\ExitWin.dcr'}
+{$R 'Copy File\CopyFile.dcr'}
+{$R 'ColumnCombo\colcoreg.dcr'}
+{$R 'Shapes\Shapes.dcr'}
+{$R 'AppExec\Appexec.dcr'}
+{$R 'List View\ELV_Reg.dcr'}
+{$ALIGN 8}
+{$ASSERTIONS OFF}
+{$BOOLEVAL OFF}
+{$DEBUGINFO ON}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{$LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO OFF}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST ON}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $400000}
+{$DESCRIPTION 'MAPS Various Tools Downloaded off the Internet'}
+{$IMPLICITBUILD OFF}
+
+requires
+  vcl,
+  vcldb,
+  bdertl,
+  vclx,
+  dclaxserver,
+  designide,
+  dclOffice2k,
+  rtl,
+  vclactnband;
+
+{%File 'DateTime\BmDtReg.d32'}
+{%File 'DateTime\BmDtCal.r32'}
+{%File 'DateTime\BmDtEdit.r16'}
+{%File 'DateTime\BmDtEdit.r32'}
+{%File 'DateTime\BmDtReg.d16'}
+{%File 'DateTime\BmDtCal.r16'}
+
+contains
+  ExitWin in 'Exit Win\ExitWin.pas',
+  CopyFile in 'Copy File\CopyFile.pas',
+  prgform in 'Copy File\prgform.pas' {progform},
+  BmDtReg in 'DateTime\BmDtReg.pas',
+  BmDtCaDb in 'DateTime\BmDtCaDb.pas',
+  BmDtCal in 'DateTime\BmDtCal.pas',
+  BmDtEdDB in 'DateTime\BmDtEdDB.pas',
+  BmDtEdFT in 'DateTime\BmDtEdFT.pas',
+  BmDtEdit in 'DateTime\BmDtEdit.pas',
+  BmDtFunc in 'DateTime\BmDtFunc.pas',
+  BmDtMisc in 'DateTime\BmDtMisc.pas',
+  BmDtProp in 'DateTime\BmDtProp.pas',
+  BmDtPop in 'DateTime\BmDtPop.pas' {BmDtCalPop},
+  BmBmp in 'DateTime\BmBmp.pas',
+  ButtonWithColor in 'Button With Color\ButtonWithColor.pas',
+  MultiLineButton in 'MultiLine Button\MultiLineButton.pas',
+  colcoreg in 'ColumnCombo\colcoreg.pas',
+  Shapes in 'Shapes\Shapes.pas',
+  NUMMIColumnComboBox in 'ColumnCombo\NUMMIColumnComboBox.pas',
+  NUMMIBmDateEdit in 'DateTime\NUMMIBmDateEdit.pas',
+  Appexec in 'AppExec\Appexec.pas',
+  currEdit in 'Currency Edit\currEdit.pas',
+  ELV_Reg in 'List View\ELV_Reg.pas',
+  dfsAbout in 'List View\DFSAbout.pas',
+  EnhListView in 'List View\EnhListView.pas',
+  ExtColEd in 'List View\ExtColEd.pas' {frmExtListColumns},
+  ExtListView in 'List View\ExtListView.pas';
+
+end.

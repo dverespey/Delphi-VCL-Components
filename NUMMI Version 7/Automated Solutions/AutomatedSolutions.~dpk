@@ -1,0 +1,58 @@
+package AutomatedSolutions;
+
+{$R *.res}
+{$R 'ASABDHLib_TLB.dcr'}
+{$R 'ASABETHERNETLib_TLB.dcr'}
+{$R 'ASABTCPLib_TLB.dcr'}
+{$ALIGN 8}
+{$ASSERTIONS ON}
+{$BOOLEVAL OFF}
+{$DEBUGINFO ON}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{$LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION ON}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO ON}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $400000}
+{$DESCRIPTION 'Automated Solutions Components'}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  vcl,
+  vclx,
+  NummiTools,
+  designide,
+  vclactnband,
+  dclado,
+  designdgm,
+  dcldb,
+  vcldesigner,
+  dclstd,
+  vcldb,
+  dbrtl,
+  adortl,
+  dclaxserver,
+  bdertl;
+
+contains
+  ASABDHLib_TLB in 'ASABDHLib_TLB.pas',
+  ASABETHERNETLib_TLB in 'ASABETHERNETLib_TLB.pas',
+  ASABTCPLib_TLB in 'ASABTCPLib_TLB.pas',
+  Mrplc in 'MrPLC.pas',
+  MrASABDH in 'MrASABDH.pas',
+  MrASABEthernet in 'MrASABEthernet.pas',
+  AppHeartbeat in 'AppHeartbeat.pas';
+
+end.

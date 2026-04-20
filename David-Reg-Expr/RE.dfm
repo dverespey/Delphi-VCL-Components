@@ -1,0 +1,70 @@
+object Form1: TForm1
+  Left = 272
+  Top = 107
+  Width = 870
+  Height = 640
+  Caption = 'Form1'
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object leExpr: TLabeledEdit
+    Left = 160
+    Top = 116
+    Width = 241
+    Height = 45
+    AutoSize = False
+    EditLabel.Width = 118
+    EditLabel.Height = 29
+    EditLabel.Caption = 'Reg Expr : '
+    EditLabel.Font.Charset = DEFAULT_CHARSET
+    EditLabel.Font.Color = clWindowText
+    EditLabel.Font.Height = -24
+    EditLabel.Font.Name = 'MS Sans Serif'
+    EditLabel.Font.Style = []
+    EditLabel.ParentFont = False
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -32
+    Font.Name = 'MS Sans Serif'
+    Font.Style = []
+    LabelPosition = lpLeft
+    LabelSpacing = 3
+    MaxLength = 32
+    ParentFont = False
+    TabOrder = 0
+    Text = '^[0-9]{5}$'
+  end
+  object leData: TLabeledEdit
+    Left = 204
+    Top = 198
+    Width = 241
+    Height = 45
+    AutoSize = False
+    EditLabel.Width = 137
+    EditLabel.Height = 29
+    EditLabel.Caption = 'Input Value : '
+    EditLabel.Font.Charset = DEFAULT_CHARSET
+    EditLabel.Font.Color = clWindowText
+    EditLabel.Font.Height = -24
+    EditLabel.Font.Name = 'MS Sans Serif'
+    EditLabel.Font.Style = []
+    EditLabel.ParentFont = False
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -32
+    Font.Name = 'MS Sans Serif'
+    Font.Style = []
+    LabelPosition = lpLeft
+    LabelSpacing = 3
+    MaxLength = 32
+    ParentFont = False
+    TabOrder = 1
+    OnKeyUp = leDataKeyUp
+  end
+end

@@ -1,0 +1,37 @@
+package Mitsubishi;
+
+{$R *.res}
+{$R '..\..\..\program files\borland\delphi7\Imports\ACTUWZDLib_TLB.dcr'}
+{$R '..\..\..\program files\borland\delphi7\Imports\ACTETHERLib_TLB.dcr'}
+{$ALIGN 8}
+{$ASSERTIONS ON}
+{$BOOLEVAL OFF}
+{$DEBUGINFO ON}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{$LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION OFF}
+{$OVERFLOWCHECKS OFF}
+{$RANGECHECKS OFF}
+{$REFERENCEINFO ON}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES OFF}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $400000}
+{$IMPLICITBUILD OFF}
+
+requires
+  rtl,
+  vcl;
+
+contains
+  ACTUWZDLib_TLB in '..\..\..\Program Files\Borland\Delphi7\Imports\ACTUWZDLib_TLB.pas',
+  ACTETHERLib_TLB in '..\..\..\Program Files\Borland\Delphi7\Imports\ACTETHERLib_TLB.pas';
+
+end.

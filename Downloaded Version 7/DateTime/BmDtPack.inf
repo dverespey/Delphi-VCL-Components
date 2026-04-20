@@ -1,0 +1,37 @@
+[DSP upload]
+Filename=BmDtPack.zip
+Replace File=DtPack97.zip
+Version=5.0b
+Description=Set of Date components: DateTime field with drop down calendar. tBmCalendar, tBmDbCalendar, tBmDateEdit, tBmDbDateEdit, tBmDateFromTo and a property editor for all Date fields. Delphi 1 to 5 & C++Builder 1 to 4.
+Delphi 1.0x=Y
+Delphi 2.0x=Y
+Delphi 3.0x=Y
+Delphi 4.0x=Y
+Delphi 5.0x=Y
+C++ Builder 1.0x=Y
+C++ Builder 3.0x=Y
+JBuilder 1.0x=N
+File Status=Freeware
+Full Source Included=Y
+Category=Visible Components
+Note=see BmDtPack.txt for instructions
+Additional info=
+FileURL=
+
+[DSP Support]
+DSP Support=N
+
+[Versions available]
+Delphi 1.0x=
+Delphi 2.0x=
+Delphi 3.0x=
+Delphi 4.0x=
+C++ Builder 1.0x=
+C++ Builder 3.0x=
+JBuilder 1.0x=
+
+[Uploader]
+Author name=BOURMAD Mehdi
+Author E-mail=bourmad@multimania.com
+Author URL=http://www.multimania.com/bourmad
+Author Section=VCL creator
